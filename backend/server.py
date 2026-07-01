@@ -896,6 +896,92 @@ SEED_LISTINGS = [
         ],
         "rating_avg": 4.89, "rating_count": 87,
     },
+    # --- Indore, India ---
+    {
+        "title": "Sarafa Nights Heritage Suite",
+        "description": "A restored haveli suite in the old city, steps from Sarafa Bazaar's midnight food street. Jali windows, marble floors, and a rooftop for chai at sunrise.",
+        "location": "Sarafa Bazaar, Old Indore",
+        "city": "Indore", "country": "India",
+        "property_type": "apartment",
+        "price_per_night": 68,
+        "bedrooms": 2, "beds": 3, "bathrooms": 2.0, "max_guests": 4,
+        "amenities": ["Wi-Fi", "Air conditioning", "Rooftop", "Breakfast", "Housekeeping", "Kitchen"],
+        "images": [
+            "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&q=80",
+            "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1200&q=80",
+            "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=1200&q=80",
+            "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1200&q=80",
+        ],
+        "rating_avg": 4.83, "rating_count": 112,
+    },
+    {
+        "title": "Vijay Nagar Boutique Studio",
+        "description": "Sleek studio in Indore's tech hub — walking distance to cafés, C21 Mall and Phoenix Citadel. Fast Wi-Fi, quiet floor, perfect for business stays.",
+        "location": "Vijay Nagar, Indore",
+        "city": "Indore", "country": "India",
+        "property_type": "apartment",
+        "price_per_night": 45,
+        "bedrooms": 1, "beds": 1, "bathrooms": 1.0, "max_guests": 2,
+        "amenities": ["Wi-Fi", "Workspace", "Air conditioning", "Elevator", "Kitchen", "Free parking"],
+        "images": [
+            "https://images.unsplash.com/photo-1551776235-dde6d482980b?w=1200&q=80",
+            "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&q=80",
+            "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200&q=80",
+            "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&q=80",
+        ],
+        "rating_avg": 4.71, "rating_count": 89,
+    },
+    {
+        "title": "Rajwada Palace-View Loft",
+        "description": "A top-floor loft framing the Rajwada palace and Krishnapura Chhatris. Exposed brick, teak floors, and a private balcony over the square.",
+        "location": "Rajwada, Indore",
+        "city": "Indore", "country": "India",
+        "property_type": "loft",
+        "price_per_night": 82,
+        "bedrooms": 1, "beds": 2, "bathrooms": 1.0, "max_guests": 3,
+        "amenities": ["City view", "Wi-Fi", "Air conditioning", "Balcony", "Kitchen", "Breakfast"],
+        "images": [
+            "https://images.unsplash.com/photo-1596436889106-be35e843f974?w=1200&q=80",
+            "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80",
+            "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=1200&q=80",
+            "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?w=1200&q=80",
+        ],
+        "rating_avg": 4.9, "rating_count": 156,
+    },
+    {
+        "title": "AB Road Skyline Serviced Apartment",
+        "description": "Modern 3BHK with panoramic city views on AB Road. Full kitchen, king beds, and 24×7 concierge — a home base for longer stays in Indore.",
+        "location": "AB Road, Indore",
+        "city": "Indore", "country": "India",
+        "property_type": "apartment",
+        "price_per_night": 120,
+        "bedrooms": 3, "beds": 4, "bathrooms": 3.0, "max_guests": 6,
+        "amenities": ["Pool", "Gym", "Wi-Fi", "Air conditioning", "Kitchen", "Washer", "Free parking", "24×7 security"],
+        "images": [
+            "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200&q=80",
+            "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80",
+            "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1200&q=80",
+            "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=80",
+        ],
+        "rating_avg": 4.86, "rating_count": 74,
+    },
+    {
+        "title": "Mhow Hills Colonial Cottage",
+        "description": "A colonial-era cottage in the hills of Mhow, 40 minutes from Indore. Deep verandas, a mango grove, and cool evenings year-round.",
+        "location": "Mhow, near Indore",
+        "city": "Indore", "country": "India",
+        "property_type": "cottage",
+        "price_per_night": 95,
+        "bedrooms": 2, "beds": 3, "bathrooms": 2.0, "max_guests": 5,
+        "amenities": ["Garden", "Fireplace", "Wi-Fi", "Kitchen", "Free parking", "Mountain view", "Breakfast"],
+        "images": [
+            "https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=1200&q=80",
+            "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?w=1200&q=80",
+            "https://images.unsplash.com/photo-1519643381401-22c77e60520e?w=1200&q=80",
+            "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1200&q=80",
+        ],
+        "rating_avg": 4.78, "rating_count": 42,
+    },
 ]
 
 
@@ -933,9 +1019,6 @@ async def seed_users():
 
 
 async def seed_listings(host_ids: List[str]):
-    count = await db.listings.count_documents({})
-    if count >= len(SEED_LISTINGS):
-        return
     for idx, raw in enumerate(SEED_LISTINGS):
         host_id = host_ids[idx % len(host_ids)]
         existing = await db.listings.find_one({"title": raw["title"]})
